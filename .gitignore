@@ -1,0 +1,20 @@
+﻿# Ignore OS / temp files
+Thumbs.db
+.DS_Store
+
+# VS Code settings
+.vscode/
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Windows shortcuts
+*.lnk
